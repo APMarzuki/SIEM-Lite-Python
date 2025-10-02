@@ -1,0 +1,5 @@
+Oct 1 09:01:00 webserver sshd[12345]: Failed password for invalid user from 10.0.0.5 port 55555 ssh2
+Oct 1 09:01:10 webserver sshd[54321]: Failed password for root from 10.0.0.5 port 55556 ssh2
+Oct 1 09:01:20 webserver sshd[54322]: Failed password for root from 10.0.0.5 port 55557 ssh2
+Oct 1 10:15:30 db-host sshd[98765]: Accepted publickey for user-admin from 192.168.1.100 port 40000 ssh2
+Oct 1 10:15:35 webserver sshd[54323]: Failed password for user-dev from 203.0.113.1 port 55558 ssh2

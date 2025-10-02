@@ -1,0 +1,24 @@
+retention_days: 0   # Keep all logs for testing
+
+logs:
+  - type: ssh_auth
+    file: ./logs/ssh_auth.log
+  - type: web_access
+    file: ./logs/access.log
+
+rules:
+  - name: SSH_Brute_Force
+    filter:
+      log_type: ssh_auth
+      action: Failed
+    threshold: 3
+    time_window_seconds: 20
+    suppression_minutes: 0   # no suppression during testing
+
+  - name: Web_Path_Scanning
+    filter:
+      log_type: web_access
+      status_code: 404
+    threshold: 2
+    time_window_seconds: 10
+    suppression_minutes: 0   # no suppression during testing

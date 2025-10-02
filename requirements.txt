@@ -1,0 +1,3 @@
+# Initial dependencies for SIEM-Lite
+# Used for flexible configuration file handling
+pyyaml
